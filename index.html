@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Bank</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #f4f4f4;
+}
+
+.navbar {
+  background: linear-gradient(to right, #309975, #58B368, #DAD873);
+  padding: 1rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  position: fixed;
+  width: 100vi;
+  height: 70px;
+}
+
+.navbar .logo{
+    font-size: 30px;
+    font-weight:700;
+}
+
+.navbar .logo span{
+  color: #DAD873;
+}
+
+.navbar nav a {
+  margin: 15px;
+  color: white;
+  text-decoration: none;
+  transition: 0.4s;
+}
+
+.navbar nav a.active,
+.navbar nav a:hover{
+  color: black;
+  border-bottom: 3px solid white ;
+}
+
+.buttons a {
+  padding: 8px 14px;
+  margin-left: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login {
+  color: white;
+}
+
+.login:hover{
+  color: black;
+}
+
+.signup {
+  background: #f6db6f;
+  color: black;
+}
+
+.signup:hover{
+  background-color: white;
+}
+
+.hero {
+  display: flex;
+  padding: 5rem 3rem;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right,  #309975, #58B368);
+  color: white;
+  height: 505px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  margin-top: 70px;
+  display: inline-block;
+  animation: bounce 0.6s ease infinite alternate;
+}
+
+@keyframes bounce {
+        to {
+            transform: translateY(-10px);
+        }
+    }
+
+.hero-text h1 span{
+  color: #DAD873;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin: 1.5rem;
+}
+
+.stats strong{
+  font-size: 30px;
+}
+
+.stats div{
+  font-size: 13px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #f6db6f;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #58B368;
+}
+
+.btn:hover{
+  background: white;
+}
+
+.hero-img img {
+  height: 450px;
+  width: 450px;
+  margin-top: 60px;
+}
+
+.services {
+  padding: 4rem 3rem;
+  text-align: center;
+  background: white;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6rem;
+  margin-top: 2rem;
+  height: 300px;
+}
+
+.one{ 
+  margin-top: 10px;
+}
+
+.one img{
+  margin-top: 80px;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  margin-left: 50px;
+   transition: 0.3s;
+}       
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.card h3{
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.card p{
+  font-size: 10px;
+  text-align: justify;
+  font-weight: 400;
+}
+
+.card:hover{
+  background: #2fb375;
+  color: white;   
+}
+
+.card1{
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  margin: 50px;
+   transition: 0.3s;
+}       
+
+.card1:hover {
+  transform: translateY(-5px);
+}
+
+
+.card1 h3{
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.card1 p{
+  font-size: 10px;
+  text-align: justify;
+  font-weight: 400;
+}
+
+.card1:hover{
+     background: #2fb375;
+  color: white; 
+}
+
+
+
+.customer {
+  display: flex;
+  align-items: center;
+  padding: 4rem 3rem;
+  background: linear-gradient(to right, #2fb375, #60c06f);
+  color: white;
+}
+
+.customer img {
+  width: 300px;
+  border-radius: 10px;
+  margin-right: 2rem;
+}
+
+.customer-text{
+  margin-left: 150px;
+}
+
+.customer-text h1{
+  font-size: 40px;
+}
+
+.customer-text p{
+  font-size: 24px;
+  margin-top: 30px;
+  font-weight: 100;
+}
+
+.footer {
+  padding: 3rem;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.subscribe h5{
+  font-weight: 400;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.subscribe p{
+   font-size: 10px;
+   margin-top: 20px;
+}
+
+.subscribe input {
+  padding: 10px;
+  width: 200px;
+  margin-top: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px;
+  background: gray;
+  margin-top: 20px;
+}
+
+::placeholder{
+  color: #ccc;
+}
+
+.subscribe button {
+  padding: 10px;
+  border: none;
+  background: #f6db6f;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.footer-btn {
+  display: flex; 
+  gap: 11rem;
+  width: 600px;
+  line-height: 2;
+}
+
+.footer-btn ul{
+  list-style: none;
+}
+.footer-btn ul li a{
+  text-decoration: none;
+  color: gray;
+
+}
+
+.footer-btn ul li a:hover{
+  color:rgb(13, 1, 1);
+}
+
+.footer-links div h4 {
+  margin-bottom: 0.5rem;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><img src="logo.png" alt="" width="30px" height="30px" > LO<span>GO<span></span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Cards</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="buttons">
+      <a href="#" class="login">Log in</a>
+      <a href="#" class="signup">Sign Up</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Your <span>Next</span> <br> <strong>Online <span>Bank.</span></strong></h1><hr>
+      <div class="stats">
+        <div><strong>6X</strong><br> Lorem Ipsum <br>Dolor Sit Amet</div>
+        <div><strong>-15%</strong><br> Lorem Ipsum <br>Dolor Sit Amet</div>
+        <div><strong>3M+</strong><br> Lorem Ipsum<br>Dolor Sit Amet</div>
+      </div>
+      <button class="btn">Download Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="girl image.png" alt="" width="100px" height="400px"/>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>Our Global Services</h2>
+    <p>we providing our clients two cards for their one <br> mission and finance</p>
+    <div class="cards">
+      <div class="one">
+      <div class="card"> <h3>Bank Transfer</h3> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit <br>amet, consectetur adipiscing elit.</p> </div>
+      <div class="card1"> <h3>Bank Transfer</h3> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit <br>amet, consectetur adipiscing elit.</p> </div>
+      </div>
+      <div class="one">
+        <div><img src="website icon.png" alt="" width="140px" height="120px"></div>
+      </div>
+      <div class="one">
+      <div class="card "> <h3>Bank Transfer</h3> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit <br> amet, consectetur adipiscing elit.</p> </div>
+      <div class="card1"> <h3>Bank Transfer</h3> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit <br>amet, consectetur adipiscing elit.</p> </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Section -->
+  <section class="customer">
+    <img src="3rd section image.png" alt="">
+    <div class="customer-text">
+      <h1>Make your customers <br> happy by giving services.</h1>
+      <p>We share common trends and strategies <br> for improving your rental income and <br> making sure you stay in high demand.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div><img src="logo.png" alt="" width="20px"> LOGO
+    <div class="subscribe">
+      <h5>Subscribe to keep up with the <br>latest news</h5>
+      <input type="email" placeholder="enter your email..." />
+      <button>→</button>
+      <p>by submitting this form, you acknowledge that you have the <br>terms of our Privacy Statement</p>
+    </div></div>
+    <div class="footer-btn">
+      <div>
+        <h4>Solutions</h4>
+        <ul>
+        <li><a href="#">Mastercard</a></li>
+        <li><a href="#">Louis Vuitton</a></li>
+        <li><a href="#">Gillette</a></li>
+        <li><a href="#">Apple</a></li>
+        <li><a href="#">General Electric</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Term and conditions</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
